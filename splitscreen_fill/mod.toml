@@ -1,0 +1,5 @@
+title = "Split-screen fill"
+description = "Special Ops in split screen: each player's view fills its half of the screen, side to side, instead of a smaller picture with black bars around it."
+author = "MW2 Recompiled"
+version = "1"
+game = "campaign"
