@@ -1,0 +1,5 @@
+title = "Centred subtitles"
+description = "Campaign: dialogue subtitles sit in the middle of the screen instead of a little to the left, where the game's own menu puts them on the console too."
+author = "MW2 Recompiled"
+version = "1"
+game = "campaign"

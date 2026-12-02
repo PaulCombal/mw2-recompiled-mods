@@ -10,6 +10,10 @@ ADD FROM FILE. A change applies from the next start of the game.
 - **splitscreen_fill**: Special Ops in split screen: each player's view fills its half of the screen,
   side to side, instead of a smaller picture with black bars around it
   ([issue #30](https://github.com/PaulCombal/mw2-recompiled/issues/30)).
+- **subtitles_centred**: dialogue subtitles in the campaign sit in the middle of the
+  screen instead of a little to the left, where the game's own menu puts them on the console too
+  ([issue #51](https://github.com/PaulCombal/mw2-recompiled/issues/51)). Its `patch.ff` holds the
+  game's two subtitle menus with that one number changed, made with `map-port patch`.
 
 ## Making one
 
